@@ -1,6 +1,6 @@
 # Resolução do Problema do Caixeiro Viajante Assimétrico (ATSP) com ILS e Algoritmo Genético
 
-> **Programa de Pós-Graduação (Mestrado)**  
+> **PPGES – Programa de Pós-Graduação em Energia e Sociedade (UCFI/RJ)**  
 > **Disciplina:** Estratégias Computacionais para Tomada de Decisão  
 > **Avaliação:** Avaliação 2 — Grupo 1 (`(VNS ou ILS) e GA`)  
 > **Professor:** Prof. Dr. Pedro Henrique Gonzalez Silva  
