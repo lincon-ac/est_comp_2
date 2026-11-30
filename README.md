@@ -21,8 +21,8 @@
 6. [Estratégia 2: Algoritmo Genético — GA (`ga_atsp.py`)](#6-estratégia-2-algoritmo-genético--ga-ga_atsppy)
 7. [Estrutura do Repositório e Guia de Execução](#7-estrutura-do-repositório-e-guia-de-execução)
 8. [Protocolo Experimental e Resultados Comparativos](#8-protocolo-experimental-e-resultados-comparativos)
-9. [Discussão Crítica e Conclusões](#9-discussão-crítica-e-conclusões)
-10. [Referências Bibliográficas](#10-referências-bibliográficas)
+9. [Conclusões](#9-conclusões)
+10. [Referências](#10-referências)
 
 ---
 
@@ -311,7 +311,7 @@ Os dados abaixo correspondem integralmente aos arquivos [`resultados_ils.csv`](.
 
 ---
 
-## 9. Discussão Crítica e Conclusões
+## 9. Conclusões
 
 1. **Superioridade do ILS em orçamentos curtos (intensificação vs. diversificação):**  
    Com apenas 2,0 segundos por execução em Python puro, o **ILS atingiu 10 de 19 ótimos exatos** (incluindo `ry48p`, `ftv70` e `rbg403`, com 403 cidades), alcançando *gap* médio de **0,52%** (0,75% na média de todas as execuções) e baixa variabilidade entre sementes. O VND multi-vizinhança (Or-opt 1/2/3 + 3-opt direcionado + Swap + 2-opt assimétrico) garante exploração exaustiva de ótimos locais de alta qualidade, enquanto o *Double-Bridge direcionado* promove saltos estruturais limpos sem violar a assimetria dos arcos.
@@ -324,13 +324,6 @@ Os dados abaixo correspondem integralmente aos arquivos [`resultados_ils.csv`](.
 
 ---
 
-## 10. Referências Bibliográficas
+## 10. Referências
 
-- **AHMED, Z. H.** Genetic Algorithm for the Traveling Salesman Problem using Sequential Constructive Crossover Operator. *International Journal of Biometrics & Bioinformatics (IJBB)*, v. 3, n. 6, p. 96–105, 2010.
-- **DAVIS, L.** Applying Adaptive Algorithms to Epistatic Domains. *Proceedings of the 9th International Joint Conference on Artificial Intelligence (IJCAI)*, p. 162–164, 1985.
-- **GOLDBERG, D. E.** *Genetic Algorithms in Search, Optimization, and Machine Learning*. Reading: Addison-Wesley, 1989.
-- **HOLLAND, J. H.** *Adaptation in Natural and Artificial Systems*. Ann Arbor: University of Michigan Press, 1975.
-- **LOURENÇO, H. R.; MARTIN, O. C.; STÜTZLE, T.** Iterated Local Search. In: GLOVER, F.; KOCHENBERGER, G. A. (Eds.). *Handbook of Metaheuristics*. Boston: Kluwer Academic Publishers, p. 320–353, 2003.
-- **MLADENOVIĆ, N.; HANSEN, P.** Variable Neighborhood Search. *Computers & Operations Research*, v. 24, n. 11, p. 1097–1100, 1997.
-- **MOSCATO, P.** On Evolution, Search, Optimization, Genetic Algorithms and Martial Arts: Towards Memetic Algorithms. *Caltech Concurrent Computation Program*, C3P Report 826, 1989.
 - **REINELT, G.** *TSPLIB 95 — Documentation*. Institut für Angewandte Mathematik, Universität Heidelberg, 1995. Disponível em: <https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/>.
