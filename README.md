@@ -1,13 +1,43 @@
-# Resolução do Problema do Caixeiro Viajante Assimétrico (ATSP) com ILS e Algoritmo Genético
+<div align="center">
+  <p>
+    <img src="assets/logo-ufcirj.png" alt="Logo UFCI/RJ" height="88" />
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="assets/logo-ppges.png" alt="Logo PPGES - Programa de Pós-Graduação em Energia e Sociedade" height="88" />
+  </p>
 
-> **PPGES – Programa de Pós-Graduação em Energia e Sociedade (UCFI/RJ)**  
-> **Disciplina:** Estratégias Computacionais para Tomada de Decisão  
-> **Avaliação:** Avaliação 2 — Grupo 1 (`(VNS ou ILS) e GA`)  
-> **Professor:** Prof. Dr. Pedro Henrique Gonzalez Silva  
-> **Integrantes do Grupo 1:**
-> - Beatriz Mazzini Marques
-> - Lincon Agrizzi Cangussu
-> - Marcus Vinícius Mariath Machado Nogueira
+  <h1>Resolução do Problema do Caixeiro Viajante Assimétrico (ATSP)<br/>com ILS e Algoritmo Genético</h1>
+
+  <p>
+    <strong>PPGES – Programa de Pós-Graduação em Energia e Sociedade (UFCI/RJ)</strong><br/>
+    <em>Disciplina: Estratégias Computacionais para Tomada de Decisão · Avaliação 2</em>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.8%2B%20(Biblioteca%20Padr%C3%A3o)-003f72?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.8+" />
+    <img src="https://img.shields.io/badge/Benchmark-TSPLIB%2095%20(ATSP)-007791?style=for-the-badge" alt="TSPLIB 95 ATSP" />
+    <img src="https://img.shields.io/badge/Grupo%201-ILS%20%26%20GA-00a878?style=for-the-badge" alt="Grupo 1: ILS e GA" />
+  </p>
+</div>
+
+---
+
+### Identificação Acadêmica
+
+| Campo | Informação |
+| :--- | :--- |
+| **Instituição** | Universidade Federal de Ciência e Inovação do Rio de Janeiro (**UFCI/RJ**) |
+| **Programa** | **PPGES** – Programa de Pós-Graduação em Energia e Sociedade (Mestrado) |
+| **Disciplina** | Estratégias Computacionais para Tomada de Decisão |
+| **Avaliação** | Avaliação 2 — **Grupo 1** (`(VNS ou ILS) e GA`) |
+| **Professor** | Prof. Dr. **Pedro Henrique Gonzalez Silva** |
+| **Integrantes** | • **Beatriz Mazzini Marques**<br/>• **Lincon Agrizzi Cangussu**<br/>• **Marcus Vinícius Mariath Machado Nogueira** |
+
+### Síntese dos Resultados (19 Instâncias Oficiais TSPLIB 95 · 2,0 s/execução)
+
+| Estratégia | Paradigma | Arquivo | Ótimos Exatos | Gap Médio (Melhor) | Gap Médio (3 Exec.) |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **ILS** (*Iterated Local Search*) | Trajetória + VND Assimétrico | [`ils_atsp.py`](./ils_atsp.py) | **10 / 19** | **0,52%** | **0,75%** |
+| **GA** (*Algoritmo Genético*) | Populacional (SCX + OX + Memético) | [`ga_atsp.py`](./ga_atsp.py) | **2 / 19** | **3,85%** | **4,85%** |
 
 ---
 
@@ -206,6 +236,9 @@ est_comp_2/
 ├── ga_atsp.py               # Implementação autônoma do Algoritmo Genético (GA)
 ├── resultados_ils.csv       # Resultados experimentais salvos do ILS (19 instâncias)
 ├── resultados_ga.csv        # Resultados experimentais salvos do GA (19 instâncias)
+├── assets/                  # Identidade visual institucional utilizada no README
+│   ├── logo-ufcirj.png      # Logo UFCI/RJ
+│   └── logo-ppges.png       # Logo PPGES (Programa de Pós-Graduação em Energia e Sociedade)
 └── instancias_atsp/         # 19 instâncias oficiais extraídas de ALL_atsp.tar
     ├── br17.atsp
     ├── ft53.atsp
@@ -327,3 +360,13 @@ Os dados abaixo correspondem integralmente aos arquivos [`resultados_ils.csv`](.
 ## 10. Referências
 
 - **REINELT, G.** *TSPLIB 95 — Documentation*. Institut für Angewandte Mathematik, Universität Heidelberg, 1995. Disponível em: <https://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/>.
+
+---
+
+<div align="center">
+  <img src="assets/logo-ufcirj.png" alt="UFCI/RJ" height="42" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/logo-ppges.png" alt="PPGES" height="42" />
+  <br/>
+  <sub><strong>PPGES – Programa de Pós-Graduação em Energia e Sociedade (UFCI/RJ)</strong> · Estratégias Computacionais para Tomada de Decisão · Avaliação 2</sub>
+</div>
